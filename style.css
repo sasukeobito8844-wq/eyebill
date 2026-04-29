@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+#welcome {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #00ffcc;
+    cursor: pointer;
+}
+
+.logo {
+    width: 80px;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    margin: 10px;
+    padding: 15px;
+    width: 140px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.card img {
+    width: 80px;
+}
+
+.total-box {
+    font-size: 30px;
+    margin: 20px;
+}
+
+.pay-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #00ff88;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.qr {
+    width: 120px;
+    margin-top: 10px;
+}
+
+.receipt {
+    background: white;
+    color: black;
+    margin: 20px auto;
+    padding: 15px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: left;
+}
