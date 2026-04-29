@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>EyeBill</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- REAL-TIME SOCKET.IO (ADDED ONLY THIS) -->
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+
+<body>
+
+<!-- WELCOME -->
+<div id="welcome">
+    <h1>👁️ EyeBill</h1>
+    <p>O olho que não falha</p>
+    <button onclick="startApp()">Start</button>
+</div>
+
+<!-- MAIN -->
+<div id="app" class="hidden">
+
+<header>
+    <img src="images/logo.png" class="logo">
+    <h1>EyeBill</h1>
+</header>
+
+<div id="products" class="grid"></div>
+
+<div class="total-box">
+    <h2 id="total">€0.00</h2>
+</div>
+
+<div class="payment">
+    <a href="https://revolut.me/kidduff_11" target="_blank" class="pay-btn">
+        Pay with Revolut
+    </a>
+
+    <img src="images/qr.png" class="qr">
+</div>
+
+<!-- RECEIPT -->
+<div class="receipt">
+    <h2>Fatura</h2>
+    <div id="receipt-items"></div>
+    <hr>
+    <p id="receipt-total"></p>
+    <p id="time"></p>
+</div>
+
+<footer>
+    <p>Thank you for shopping with us</p>
+    <p>eyebill444@gmail.com</p>
+    <a href="https://www.instagram.com/eyebill11?igsh=ZjIyaHAxeHpjMHc5&utm_source=qr" target="_blank">
+        Instagram
+    </a>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
